@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+playwright-report-*/
+artifacts/
+*.local
+*.log
+
+# Nested sibling experiment (published from its own repo)
+cabin-atlas/
+
+# Local agent / IDE scratch
+.agents/
+.codex/
+.claude/
